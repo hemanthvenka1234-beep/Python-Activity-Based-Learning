@@ -1,0 +1,94 @@
+Algorithm
+1. Start.
+2. Read total classes conducted.
+3. Read classes attended.
+4. Read required attendance percentage.
+5. Validate the input values.
+6. Calculate current attendance percentage.
+7. Check whether attendance meets the requirement.
+8. If eligible, display the eligibility message.
+9. Otherwise, calculate the minimum additional classes using a loop.
+10. Display the additional classes required and final attendance.
+11. Stop.
+Flowchart
+          START
+            |
+            v
+      Input Details
+            |
+            v
+       Validate Input
+            |
+            v
+   Calculate Attendance %
+            |
+            v
+   Is Attendance >= Required?
+         /       \
+       YES        NO
+        |          |
+        v          v
+   Display       Calculate
+   Eligible      Extra Classes
+        |          |
+        |          v
+        |      Display Extra
+        |      Classes Needed
+        |          |
+        v          v
+           STOP
+
+Pseudocode
+BEGIN
+
+INPUT total_classes
+INPUT attended_classes
+INPUT required_percentage
+
+IF inputs are invalid THEN
+    DISPLAY "Invalid attendance details"
+
+ELSE
+    current = (attended_classes / total_classes) * 100
+
+    DISPLAY current
+
+    IF current >= required_percentage THEN
+        DISPLAY "Eligible for examination"
+
+    ELSE
+        extra = 0
+
+        WHILE attendance is below required percentage
+            extra = extra + 1
+        END WHILE
+
+        DISPLAY extra
+        DISPLAY final attendance
+    END IF
+
+END IF
+
+END
+
+7. Python Source Code
+Use the same working Python code that we tested in Project 1.
+8. Test Cases
+Test	Total Classes	Attended	Required	Expected Result
+1	100	65	75	40 extra classes
+2	100	80	75	Eligible
+3	50	30	75	30 extra classes
+4	100	90	75	Eligible
+
+ Output Screenshot
+Insert the screenshot of your successfully executed Python program here.
+
+Sample Output:
+Current Attendance: 65.0 %
+
+You are not eligible currently.
+Minimum consecutive classes to attend: 40
+Attendance after recovery: 75.0 %
+
+ Conclusion
+The Attendance Recovery Computation program successfully calculates the current attendance percentage and determines the minimum number of consecutive classes required to achieve the specified attendance eligibility. This project demonstrates the use of variables, operators, conditional statements and loops in Python.
